@@ -1,5 +1,4 @@
-Fuchsia Open Source Template Repository
-=======================================
+Broadcom Dongle Host Driver (DHD)
+=================================
 
-This repository is a template that we will use when creating new open source
-repositories for Fuchsia.
+Broadcom DHD wireless networking driver source.

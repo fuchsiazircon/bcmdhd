@@ -1,0 +1,16 @@
+Name: BCMDHD
+URL: https://www.broadcom.com
+Version: 1.363.59.144.bsd
+License: BSD
+License File: LICENSE
+Local Modifications:
+
+* Added Broadcom to AUTHORS
+* Added LICENSE
+* Added README.fuchsia
+* Added stub README.md with name and short description
+
+Description:
+
+Broadcom Dongle Host Driver (DHD) for 802.11 wireless networking.
+
