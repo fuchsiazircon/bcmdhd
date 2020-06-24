@@ -5,10 +5,15 @@ License: BSD
 License File: LICENSE
 Local Modifications:
 
-* Added Broadcom to AUTHORS
-* Added LICENSE
-* Added README.fuchsia
-* Added stub README.md with name and short description
+* fxr/401313
+  * Added Broadcom to AUTHORS
+  * Added LICENSE
+  * Added README.fuchsia
+  * Added stub README.md with name and short description
+* fxr/401994
+  * Extracted cross-driver (bcmdhd/brcmfmac) symbols into crossdriver/dhd.h
+  * Extracted cross-driver (bcmdhd/brcmfmac) symbols into crossdriver/bcmwifi_channels.h
+  * Added crossdriver/BUILD.gn
 
 Description:
 
