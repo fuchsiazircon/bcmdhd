@@ -30,6 +30,8 @@
 
 #include <stdint.h>
 
+#include "bcmwifi_channels.h"
+
 #define WSTATS_CNT_T_VERSION    1
 #define WSTATS_RATE_RANGE_11B   4
 #define WSTATS_RATE_RANGE_11G   8
@@ -100,5 +102,8 @@ struct histograms_report {
 };
 
 using histograms_report_t = histograms_report;
+
+bool get_histograms(wl_wstats_cnt_t wl_stats_cnt, chanspec_t chanspec, uint32_t version,
+                    uint32_t rxchain, histograms_report_t* out_report);
 
 #endif  // THIRD_PARTY_BCMDHD_CROSSDRIVER_DHD_H_
