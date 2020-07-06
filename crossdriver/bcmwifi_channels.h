@@ -142,6 +142,55 @@ using chanspec_t = uint16_t;
                                                         (((channel) <= CH_MAX_2G_CHANNEL) ? \
                                                         WL_CHANSPEC_BAND_2G : WL_CHANSPEC_BAND_5G))
 
+/* simple MACROs to get different fields of chanspec */
+// TODO(karlward) What about W11AC_80P80 version of these?
+#define CHSPEC_CHANNEL(chspec)  ((uint8_t)((chspec) & WL_CHANSPEC_CHAN_MASK))
+#define CHSPEC_CHAN1(chspec)    ((chspec) & WL_CHANSPEC_CHAN1_MASK) >> WL_CHANSPEC_CHAN1_SHIFT
+#define CHSPEC_CHAN2(chspec)    ((chspec) & WL_CHANSPEC_CHAN2_MASK) >> WL_CHANSPEC_CHAN2_SHIFT
+#define CHSPEC_BAND(chspec)             ((chspec) & WL_CHANSPEC_BAND_MASK)
+#define CHSPEC_CTL_SB(chspec)   ((chspec) & WL_CHANSPEC_CTL_SB_MASK)
+#define CHSPEC_BW(chspec)               ((chspec) & WL_CHANSPEC_BW_MASK)
+
+// TODO(karlward) What about WL11N_20MHZONLY version of these?
+//#define CHSPEC_IS2P5(chspec)    (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_2P5)
+//#define CHSPEC_IS5(chspec)      (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_5)
+#define CHSPEC_IS10(chspec)     (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_10)
+#define CHSPEC_IS20(chspec)     (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_20)
+#define CHSPEC_IS40(chspec)     (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_40)
+#define CHSPEC_IS80(chspec)     (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_80)
+//#define CHSPEC_IS160(chspec)    (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_160)
+//#define CHSPEC_IS8080(chspec)   (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_8080)
+
+// TODO(karlward) What about WL11N_20MHZONLY and !WL11ULB versions of this?
+/* This MACRO is strictly to avoid abandons in existing code with ULB feature and is in no way
+ * optimial to use. Should be replaced with CHSPEC_BW_LE() instead
+ */
+#define BW_LE20(bw)              (((bw) == WL_CHANSPEC_BW_2P5) || \
+                           ((bw) == WL_CHANSPEC_BW_5) || \
+                           ((bw) == WL_CHANSPEC_BW_10) || \
+                           ((bw) == WL_CHANSPEC_BW_20))
+
+#define BW_LE40(bw)             (BW_LE20(bw) || ((bw) == WL_CHANSPEC_BW_40))
+#define BW_LE80(bw)             (BW_LE40(bw) || ((bw) == WL_CHANSPEC_BW_80))
+#define BW_LE160(bw)            (BW_LE80(bw) || ((bw) == WL_CHANSPEC_BW_160))
+
+#define CHSPEC_IS5G(chspec)     (((chspec) & WL_CHANSPEC_BAND_MASK) == WL_CHANSPEC_BAND_5G)
+#define CHSPEC_IS2G(chspec)     (((chspec) & WL_CHANSPEC_BAND_MASK) == WL_CHANSPEC_BAND_2G)
+#define CHSPEC_SB_UPPER(chspec) \
+     ((((chspec) & WL_CHANSPEC_CTL_SB_MASK) == WL_CHANSPEC_CTL_SB_UPPER) && \
+     (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_40))
+#define CHSPEC_SB_LOWER(chspec) \
+     ((((chspec) & WL_CHANSPEC_CTL_SB_MASK) == WL_CHANSPEC_CTL_SB_LOWER) && \
+     (((chspec) & WL_CHANSPEC_BW_MASK) == WL_CHANSPEC_BW_40))
+
+static inline int lower_20_sb(int channel) {
+  return channel > CH_10MHZ_APART ? (channel - CH_10MHZ_APART) : 0;
+}
+
+static inline int upper_20_sb(int channel) {
+  return (channel < (MAXCHANNEL - CH_10MHZ_APART)) ? channel + CH_10MHZ_APART : 0;
+}
+
 /* Legacy Chanspec defines
  * These are the defines for the previous format of the chanspec_t
  */
@@ -165,7 +214,7 @@ using chanspec_t = uint16_t;
 #define WL_LCHANSPEC_BAND_5G            0x1000
 #define WL_LCHANSPEC_BAND_2G            0x2000
 
-#define LCHSPEC_CHANNEL(chspec) ((uint8)((chspec) & WL_LCHANSPEC_CHAN_MASK))
+#define LCHSPEC_CHANNEL(chspec) ((uint8_t)((chspec) & WL_LCHANSPEC_CHAN_MASK))
 #define LCHSPEC_BAND(chspec)    ((chspec) & WL_LCHANSPEC_BAND_MASK)
 #define LCHSPEC_CTL_SB(chspec)  ((chspec) & WL_LCHANSPEC_CTL_SB_MASK)
 #define LCHSPEC_BW(chspec)      ((chspec) & WL_LCHANSPEC_BW_MASK)
@@ -182,11 +231,27 @@ using chanspec_t = uint16_t;
         ((((chspec) & WL_LCHANSPEC_CTL_SB_MASK) == WL_LCHANSPEC_CTL_SB_LOWER) && \
         (((chspec) & WL_LCHANSPEC_BW_MASK) == WL_LCHANSPEC_BW_40))
 
-#define LCHSPEC_CREATE(chan, band, bw, sb)  ((uint16)((chan) | (sb) | (bw) | (band)))
+#define LCHSPEC_CREATE(chan, band, bw, sb)  ((uint16_t)((chan) | (sb) | (bw) | (band)))
 
 #define CH20MHZ_LCHSPEC(channel) \
         (chanspec_t)((chanspec_t)(channel) | WL_LCHANSPEC_BW_20 | \
         WL_LCHANSPEC_CTL_SB_NONE | (((channel) <= CH_MAX_2G_CHANNEL) ? \
         WL_LCHANSPEC_BAND_2G : WL_LCHANSPEC_BAND_5G))
+
+/* 80MHz channels in 5GHz band */
+static const uint8_t wf_5g_80m_chans[] =
+{42, 58, 106, 122, 138, 155};
+#define WF_NUM_5G_80M_CHANS \
+	(sizeof(wf_5g_80m_chans)/sizeof(uint8_t))
+
+/*
+ * Verify the chanspec is using a legal set of parameters, i.e. that the
+ * chanspec specified a band, bw, ctl_sb and channel and that the
+ * combination could be legal given any set of circumstances.
+ * Returns true if chanspec is malformed, false if it looks good.
+ *
+ * Ported from wf_chspec_malformed.
+ */
+bool chspec_malformed(chanspec_t chanspec);
 
 #endif  // THIRD_PARTY_BCMDHD_CROSSDRIVER_BCMWIFI_CHANNELS_H_

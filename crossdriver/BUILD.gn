@@ -1,11 +1,19 @@
 # Crossdriver (bcmdhd/brcmfmac) symbols extracted from bcmdhd.
-static_library("bcmdhd_crossdriver") {
+source_set("bcmdhd_crossdriver") {
   public = [
     "bcmwifi_channels.h",
+    "bcmwifi_channels.cc",
     "dhd.h",
+    "dhd.cc",
+    "wl_cfg80211.h",
+    "wl_cfg80211.cc",
   ]
   sources = [
     "bcmwifi_channels.h",
+    "bcmwifi_channels.cc",
     "dhd.h",
+    "dhd.cc",
+    "wl_cfg80211.h",
+    "wl_cfg80211.cc",
   ]
 }
