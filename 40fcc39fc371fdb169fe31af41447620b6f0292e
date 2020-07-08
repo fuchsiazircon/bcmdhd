@@ -16,6 +16,120 @@
       "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9ad89d26_35d936fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-07-08T21:30:20Z",
+      "side": 1,
+      "message": "👍",
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba5f9747_3a8f82df",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-07-08T21:30:20Z",
+      "side": 1,
+      "message": "Should we also copy the comment?",
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2d6c02ee_0bfb759a",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-07-08T21:30:20Z",
+      "side": 1,
+      "message": "If we\u0027re not going to do the assert should we return true to indicate that the value is malformed?",
+      "range": {
+        "startLine": 75,
+        "startChar": 13,
+        "endLine": 75,
+        "endChar": 18
+      },
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0fdc82f_e6a3656e",
+        "filename": "crossdriver/bcmwifi_channels.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-07-08T21:30:20Z",
+      "side": 1,
+      "message": "The spacing (here and on line 152) appears off. Do we/should we run this file through \u0027fx format-code\u0027?",
+      "range": {
+        "startLine": 150,
+        "startChar": 32,
+        "endLine": 150,
+        "endChar": 40
+      },
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "509daaa4_4745a2a2",
+        "filename": "crossdriver/wl_cfg80211.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-07-08T21:30:20Z",
+      "side": 1,
+      "message": "nit: extra space",
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "adc87166_3a1204c7",
+        "filename": "crossdriver/wl_cfg80211.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-07-08T21:30:20Z",
+      "side": 1,
+      "message": "Do we really need to disable clang-format (here and in other files)?",
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
