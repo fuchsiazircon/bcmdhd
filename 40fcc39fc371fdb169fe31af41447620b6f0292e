@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9bc6874a_8363e42f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-07-08T16:03:44Z",
+      "side": 1,
+      "message": "This change will be followed by more substantive changes in fxr/404558 and fxr/404977.\n\nI was hoping to avoid adding more code inside of third_party/bcmdhd, but we haven\u0027t gotten an answer yet on fxb/54200 so this is the fastest way forward for now.",
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
