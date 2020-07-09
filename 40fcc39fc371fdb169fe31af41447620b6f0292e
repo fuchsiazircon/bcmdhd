@@ -53,6 +53,24 @@
     },
     {
       "key": {
+        "uuid": "107702c5_d0f2f263",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-07-09T11:14:58Z",
+      "side": 1,
+      "message": "Done. Do you want the comments above each function in the other .cc files? I was going with function comments in the .h files only. I could go either way.",
+      "parentUuid": "ba5f9747_3a8f82df",
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2d6c02ee_0bfb759a",
         "filename": "crossdriver/bcmwifi_channels.cc",
         "patchSetId": 3
@@ -64,6 +82,30 @@
       "writtenOn": "2020-07-08T21:30:20Z",
       "side": 1,
       "message": "If we\u0027re not going to do the assert should we return true to indicate that the value is malformed?",
+      "range": {
+        "startLine": 75,
+        "startChar": 13,
+        "endLine": 75,
+        "endChar": 18
+      },
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "62b05fe4_70615bb3",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-07-09T11:14:58Z",
+      "side": 1,
+      "message": "Great catch. I added a comment about the change from the original assertion too.",
+      "parentUuid": "2d6c02ee_0bfb759a",
       "range": {
         "startLine": 75,
         "startChar": 13,
@@ -99,6 +141,30 @@
     },
     {
       "key": {
+        "uuid": "089475b3_bca6f29e",
+        "filename": "crossdriver/bcmwifi_channels.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-07-09T11:14:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0fdc82f_e6a3656e",
+      "range": {
+        "startLine": 150,
+        "startChar": 32,
+        "endLine": 150,
+        "endChar": 40
+      },
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "509daaa4_4745a2a2",
         "filename": "crossdriver/wl_cfg80211.cc",
         "patchSetId": 3
@@ -116,6 +182,24 @@
     },
     {
       "key": {
+        "uuid": "79c8df45_5bcc5b50",
+        "filename": "crossdriver/wl_cfg80211.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-07-09T11:14:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "509daaa4_4745a2a2",
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "adc87166_3a1204c7",
         "filename": "crossdriver/wl_cfg80211.cc",
         "patchSetId": 3
@@ -130,6 +214,24 @@
       "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da116c19_e3e636ad",
+        "filename": "crossdriver/wl_cfg80211.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-07-09T11:14:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "adc87166_3a1204c7",
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
