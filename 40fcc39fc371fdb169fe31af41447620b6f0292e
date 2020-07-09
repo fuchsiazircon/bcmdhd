@@ -71,6 +71,24 @@
     },
     {
       "key": {
+        "uuid": "e3992afe_2eac1fab",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-07-09T14:55:14Z",
+      "side": 1,
+      "message": "Ah, I didn\u0027t notice that. As long as we\u0027re not losing them, having them in the .h files is fine with me.",
+      "parentUuid": "107702c5_d0f2f263",
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2d6c02ee_0bfb759a",
         "filename": "crossdriver/bcmwifi_channels.cc",
         "patchSetId": 3
@@ -115,6 +133,30 @@
       "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "609aa163_fc55e8a1",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-07-09T14:55:14Z",
+      "side": 1,
+      "message": "Great, thanks!",
+      "parentUuid": "62b05fe4_70615bb3",
+      "range": {
+        "startLine": 75,
+        "startChar": 13,
+        "endLine": 75,
+        "endChar": 18
+      },
+      "revId": "40fcc39fc371fdb169fe31af41447620b6f0292e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
