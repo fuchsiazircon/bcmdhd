@@ -166,6 +166,7 @@ using chanspec_t = uint16_t;
 #define BW_LE40(bw) (BW_LE20(bw) || ((bw) == WL_CHANSPEC_BW_40))
 #define BW_LE80(bw) (BW_LE40(bw) || ((bw) == WL_CHANSPEC_BW_80))
 #define BW_LE160(bw) (BW_LE80(bw) || ((bw) == WL_CHANSPEC_BW_160))
+#define CHSPEC_BW_LE20(chspec) (BW_LE20(CHSPEC_BW(chspec)))
 
 #define CHSPEC_IS5G(chspec) (((chspec)&WL_CHANSPEC_BAND_MASK) == WL_CHANSPEC_BAND_5G)
 #define CHSPEC_IS2G(chspec) (((chspec)&WL_CHANSPEC_BAND_MASK) == WL_CHANSPEC_BAND_2G)
@@ -235,5 +236,10 @@ static const uint8_t wf_5g_80m_chans[] = {42, 58, 106, 122, 138, 155};
  * Ported from wf_chspec_malformed.
  */
 bool chspec_malformed(chanspec_t chanspec);
+
+// This function returns the channel number that control traffic is being sent on, for 20MHz
+// channels this is just the channel number, for 40MHZ, 80MHz, 160MHz channels it is the 20MHZ
+// sideband depending on the chanspec selected. Ported from wf_chspec_ctlchan().
+uint8_t chspec_ctlchan(chanspec_t chspec);
 
 #endif  // THIRD_PARTY_BCMDHD_CROSSDRIVER_BCMWIFI_CHANNELS_H_

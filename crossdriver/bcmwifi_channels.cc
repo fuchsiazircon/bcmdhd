@@ -25,6 +25,12 @@
 
 #include "bcmwifi_channels.h"
 
+#include <zircon/assert.h>
+
+static const uint8_t chspec_bw_mhz[] = {5, 10, 20, 40, 80, 160, 160};
+
+#define WF_NUM_BW (sizeof(chspec_bw_mhz) / sizeof(uint8_t))
+
 bool chspec_malformed(chanspec_t chanspec) {
   uint16_t chspec_bw = CHSPEC_BW(chanspec);
   uint16_t chspec_ch = CHSPEC_CHANNEL(chanspec);
@@ -76,4 +82,62 @@ bool chspec_malformed(chanspec_t chanspec) {
     }
   }
   return false;
+}
+
+// bw in MHz, return the channel count from the center channel to the the channel at the edge of the
+// band
+static uint8_t center_chan_to_edge(uint32_t bw) {
+  // edge channels separated by BW - 10MHz on each side delta from cf to edge is half of that, MHz
+  // to channel num conversion is 5MHz/channel
+  return (uint8_t)(((bw - 20) / 2) / 5);
+}
+
+// return channel number of the low edge of the band given the center channel and BW
+static uint8_t channel_low_edge(uint32_t center_ch, uint32_t bw) {
+  return (uint8_t)(center_ch - center_chan_to_edge(bw));
+}
+
+// return control channel given center channel and side band
+static uint8_t channel_to_ctl_chan(uint32_t center_ch, uint32_t bw, uint32_t sb) {
+  return (uint8_t)(channel_low_edge(center_ch, bw) + sb * 4);
+}
+
+// convert bandwidth from chanspec to MHz
+static uint32_t bw_chspec_to_mhz(chanspec_t chspec) {
+  uint32_t bw;
+
+  bw = (chspec & WL_CHANSPEC_BW_MASK) >> WL_CHANSPEC_BW_SHIFT;
+  return (bw >= WF_NUM_BW ? 0 : chspec_bw_mhz[bw]);
+}
+
+// Return the control channel of the given chanspec.
+uint8_t chspec_ctlchan(chanspec_t chspec) {
+  uint32_t center_chan;
+  uint32_t bw_mhz;
+  uint32_t sb;
+
+  ZX_ASSERT(!chspec_malformed(chspec));
+
+  // Is there a sideband ?
+  if (CHSPEC_BW_LE20(chspec)) {
+    return CHSPEC_CHANNEL(chspec);
+  } else {
+    sb = CHSPEC_CTL_SB(chspec) >> WL_CHANSPEC_CTL_SB_SHIFT;
+
+    if (CHSPEC_IS8080(chspec)) {
+      // For an 80+80 MHz channel, the sideband 'sb' field is an 80 MHz sideband (LL, LU, UL, LU)
+      // for the 80 MHz frequency segment 0.
+      uint32_t chan_id = CHSPEC_CHAN1(chspec);
+
+      bw_mhz = 80;
+
+      // convert from channel index to channel number
+      center_chan = wf_5g_80m_chans[chan_id];
+    } else {
+      bw_mhz = bw_chspec_to_mhz(chspec);
+      center_chan = CHSPEC_CHANNEL(chspec) >> WL_CHANSPEC_CHAN_SHIFT;
+    }
+
+    return (channel_to_ctl_chan(center_chan, bw_mhz, sb));
+  }
 }
