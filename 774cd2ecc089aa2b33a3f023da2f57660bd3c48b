@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "bf35cbbe_564c3367",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 36664
+      },
+      "writtenOn": "2020-09-14T22:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "11807f30_5917931e",
+      "range": {
+        "startLine": 92,
+        "startChar": 0,
+        "endLine": 100,
+        "endChar": 1
+      },
+      "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6dc835d4_d4ef349c",
         "filename": "crossdriver/bcmwifi_channels.cc",
         "patchSetId": 2
@@ -62,6 +86,30 @@
       "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "604b6dd8_98b39db5",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 36664
+      },
+      "writtenOn": "2020-09-14T22:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dc835d4_d4ef349c",
+      "range": {
+        "startLine": 127,
+        "startChar": 0,
+        "endLine": 131,
+        "endChar": 3
+      },
+      "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
@@ -88,6 +136,30 @@
     },
     {
       "key": {
+        "uuid": "c2d5cca6_ddc63f5f",
+        "filename": "crossdriver/bcmwifi_channels.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 36664
+      },
+      "writtenOn": "2020-09-14T22:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "78efb022_05bf6e65",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 22
+      },
+      "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0fc8a538_151216ce",
         "filename": "crossdriver/bcmwifi_channels.h",
         "patchSetId": 2
@@ -108,6 +180,30 @@
       "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "afb68d47_96cc0d22",
+        "filename": "crossdriver/bcmwifi_channels.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 36664
+      },
+      "writtenOn": "2020-09-14T22:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0fc8a538_151216ce",
+      "range": {
+        "startLine": 241,
+        "startChar": 6,
+        "endLine": 241,
+        "endChar": 23
+      },
+      "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
