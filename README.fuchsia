@@ -14,6 +14,8 @@ Local Modifications:
   * Extracted cross-driver (bcmdhd/brcmfmac) symbols into crossdriver/dhd.h
   * Extracted cross-driver (bcmdhd/brcmfmac) symbols into crossdriver/bcmwifi_channels.h
   * Added crossdriver/BUILD.gn
+* fxr/427094
+  * Extracted additional cross-driver (bcmdhd/brcmfmac) symbols into crossdriver/bcmwifi_channels.cc
 
 Description:
 
