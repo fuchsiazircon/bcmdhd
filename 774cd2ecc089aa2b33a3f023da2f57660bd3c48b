@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d10c0f6_bb0ce8f5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36664
+      },
+      "writtenOn": "2020-09-14T18:38:21Z",
+      "side": 1,
+      "message": "Hi Karl,\n\nI am including code that determines the control channel of a given chanspec. I will send out the corresponding driver change shortly. Please review when you get a chance.\n\nThanks,\n\nKarthik",
+      "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
