@@ -16,6 +16,98 @@
       "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "11807f30_5917931e",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-14T19:57:30Z",
+      "side": 1,
+      "message": "I think we should format this code according to Fuchsia conventions, not Linux conventions.",
+      "range": {
+        "startLine": 92,
+        "startChar": 0,
+        "endLine": 100,
+        "endChar": 1
+      },
+      "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6dc835d4_d4ef349c",
+        "filename": "crossdriver/bcmwifi_channels.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-14T19:57:30Z",
+      "side": 1,
+      "message": "IMO this function comment belongs in the header, not here.",
+      "range": {
+        "startLine": 127,
+        "startChar": 0,
+        "endLine": 131,
+        "endChar": 3
+      },
+      "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "78efb022_05bf6e65",
+        "filename": "crossdriver/bcmwifi_channels.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-14T19:57:30Z",
+      "side": 1,
+      "message": "I would rather we use the uint32_t and uint8_t types instead of aliases.",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 22
+      },
+      "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0fc8a538_151216ce",
+        "filename": "crossdriver/bcmwifi_channels.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-14T19:57:30Z",
+      "side": 1,
+      "message": "What does the wf_ prefix mean? I would name this chspec_ctlchan.\n\nPlease include a comment in this header that describes what the function does, with a note that it is ported from  (like the chspec_malformed comment above). I think the existing function\u0027s comment is in the CC file, or at https://source.corp.google.com/fuchsia/third_party/bcmdhd/bcmwifi_channels.c;rcl\u003d4ad366b77c123c4e5c93af7292b6afaa58bb14b8;l\u003d753",
+      "range": {
+        "startLine": 241,
+        "startChar": 6,
+        "endLine": 241,
+        "endChar": 23
+      },
+      "revId": "774cd2ecc089aa2b33a3f023da2f57660bd3c48b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
