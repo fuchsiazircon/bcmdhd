@@ -46,12 +46,16 @@ using event_msgs_ext_command_t = enum event_msgs_ext_command {
  * @max_get_size: only for iovar get, indicating the max mask length of the event mask.
  * @event_mask: the event mask bits.
  */
-using eventmsgs_ext_t = struct eventmsgs_ext {
+template<size_t N>
+struct eventmsgs_ext {
   uint8_t version;
   uint8_t command;
   uint8_t length;
   uint8_t max_get_size;
-  uint8_t event_mask[1];
+  uint8_t event_mask[N];
+
 };
 
+template<size_t N>
+using eventmsgs_ext_t = struct eventmsgs_ext<N>;
 #endif  // THIRD_PARTY_BCMDHD_CROSSDRIVER_WLIOCTL_H_
