@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "89096a50_cff1d5e1",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-18T14:37:22Z",
+      "side": 1,
+      "message": "In bcmdhd, this is a typedef enum. I suggest adding a modern type alias:\n\nusing event_msgs_ext_command_t \u003d struct event_msgs_ext_command { ...\n\ngo/totw/81",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 4
+      },
+      "revId": "353cac054fa48ed15c0e48a58509ea4994d3094e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9fda2614_a5f03970",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-18T14:37:22Z",
+      "side": 1,
+      "message": "In bcmdhd this macro uses the eventmsgs_ext_t type alias.",
+      "range": {
+        "startLine": 37,
+        "startChar": 43,
+        "endLine": 37,
+        "endChar": 56
+      },
+      "revId": "353cac054fa48ed15c0e48a58509ea4994d3094e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5959b2b_874295db",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-18T14:37:22Z",
+      "side": 1,
+      "message": "This name doesn\u0027t match the struct name.",
+      "range": {
+        "startLine": 40,
+        "startChar": 10,
+        "endLine": 40,
+        "endChar": 25
+      },
+      "revId": "353cac054fa48ed15c0e48a58509ea4994d3094e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5be7a27_8e4bc613",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-18T14:37:22Z",
+      "side": 1,
+      "message": "The original comment on the len field has some additional info that is not present in this comment: \n\n/* len-\tfor SET it would be mask size from the application to the firmware */\n/*\t\tfor GET it would be actual firmware mask size */",
+      "range": {
+        "startLine": 42,
+        "startChar": 3,
+        "endLine": 46,
+        "endChar": 36
+      },
+      "revId": "353cac054fa48ed15c0e48a58509ea4994d3094e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a1806f7_9bc94214",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-18T14:37:22Z",
+      "side": 1,
+      "message": "Similar to above, this is a typedef enum in bcmdhd. Consider adding an alias:\n\nusing eventmsgs_ext_t \u003d struct eventmsgs_ext { ...\n\nAnd adjust the EVENTMSGS_EXT_STRUCT_SIZE macro to refer to the type eventmsgs_ext_t.",
+      "range": {
+        "startLine": 48,
+        "startChar": 0,
+        "endLine": 48,
+        "endChar": 6
+      },
+      "revId": "353cac054fa48ed15c0e48a58509ea4994d3094e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
