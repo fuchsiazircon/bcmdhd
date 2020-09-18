@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1fabfd1e_68006568",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 44424
+      },
+      "writtenOn": "2020-09-18T17:19:41Z",
+      "side": 1,
+      "message": "Doesn\u0027t need a placeholder here because of Flexible Array Member.",
+      "range": {
+        "startLine": 54,
+        "startChar": 20,
+        "endLine": 54,
+        "endChar": 22
+      },
+      "revId": "075dfaa73e647e2b106157d88116310ad660a255",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
