@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c4031301_3644ce5b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2020-09-18T21:48:54Z",
+      "side": 1,
+      "message": "A parting thought on templating the new type so code using the new type can avoid heap allocation.",
+      "revId": "0c465794ae197d6fa2ce731782a15fd637e3cada",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8e135d53_538dbb8f",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2020-09-18T21:48:54Z",
+      "side": 1,
+      "message": "This comment is a bit late, but may I suggest changing this to following so code dependent on this data structure can avoid heap allocation?\n```\ntemplate\u003csize_t N\u003e\nstruct eventmsgs_ext {\n  uint8_t version;\n  uint8_t command;\n  uint8_t length;\n  uint8_t max_get_size;\n  uint8_t event_mask[N];\n} eventmsgs_ext_t;\n```\n\nI\u0027m not sure how to properly resolve this pattern with the `using` keyword.",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 2
+      },
+      "revId": "0c465794ae197d6fa2ce731782a15fd637e3cada",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
