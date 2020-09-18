@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8b4fbcaf_acfe0968",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44424
+      },
+      "writtenOn": "2020-09-18T07:06:02Z",
+      "side": 1,
+      "message": "Sorry for ignoring the license issue, thanks to Josh for reminding. Moving the definitions of eventmsgs to crossdriver, the other change in brcmfmac is incoming. Thanks!",
+      "revId": "ef5aee04c67a62c99c77702b2ccc4990d5d7a3af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
