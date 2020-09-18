@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "47bcb26a_41977b26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2020-09-18T23:02:40Z",
+      "side": 1,
+      "message": "Last minute change to template eventmsgs_ext_t so any user of it can specify the flexible array length at compile time.",
+      "revId": "5ead7d91e87e82d77702b2cc5eb315b5749b1dd3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
