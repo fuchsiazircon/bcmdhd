@@ -22,6 +22,30 @@
       "revId": "075dfaa73e647e2b106157d88116310ad660a255",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3095589d_1da647ec",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-09-18T18:26:30Z",
+      "side": 1,
+      "message": "Is there any reason not to specify the size explicitly? The side effect of using the flexible array member is that the flexible array member must be the last member. What if the struct fields change in bcmdhd later?",
+      "parentUuid": "1fabfd1e_68006568",
+      "range": {
+        "startLine": 54,
+        "startChar": 20,
+        "endLine": 54,
+        "endChar": 22
+      },
+      "revId": "075dfaa73e647e2b106157d88116310ad660a255",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
