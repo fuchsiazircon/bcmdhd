@@ -46,6 +46,30 @@
       "revId": "075dfaa73e647e2b106157d88116310ad660a255",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "84dfbe93_aba0b812",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 44424
+      },
+      "writtenOn": "2020-09-18T18:39:26Z",
+      "side": 1,
+      "message": "Just to make it a little bit cleaner. The struct fields will only change if the firmware update there handler of this struct, but it\u0027s also likely to happen, so I\u0027ll change it back. Thanks!",
+      "parentUuid": "3095589d_1da647ec",
+      "range": {
+        "startLine": 54,
+        "startChar": 20,
+        "endLine": 54,
+        "endChar": 22
+      },
+      "revId": "075dfaa73e647e2b106157d88116310ad660a255",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
