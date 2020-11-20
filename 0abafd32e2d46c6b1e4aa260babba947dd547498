@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba4f6311_bf318ed9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44424
+      },
+      "writtenOn": "2020-11-20T23:34:37Z",
+      "side": 1,
+      "message": "This is the struct for SAE authentication process that we refer to in bcmdhd driver. Thanks!",
+      "revId": "0abafd32e2d46c6b1e4aa260babba947dd547498",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
