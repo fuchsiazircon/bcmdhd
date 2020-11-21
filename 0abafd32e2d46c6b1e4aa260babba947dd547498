@@ -33,6 +33,24 @@
       "message": "Zhiyi,\n\nIs this copied over from the dhd driver source? Any reason why we cannot add it directly in the driver source? Thanks.",
       "revId": "0abafd32e2d46c6b1e4aa260babba947dd547498",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ebed9cc_f40723aa",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 44424
+      },
+      "writtenOn": "2020-11-21T18:49:04Z",
+      "side": 1,
+      "message": "This is a new struct introduced in brcm\u0027s WPA3 support patch for dhd driver, it should be added into dhd driver in the future, should I add it directly in the driver source for now? Thanks.",
+      "parentUuid": "6db60767_e43a992c",
+      "revId": "0abafd32e2d46c6b1e4aa260babba947dd547498",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
