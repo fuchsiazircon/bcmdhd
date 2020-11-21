@@ -16,6 +16,23 @@
       "message": "This is the struct for SAE authentication process that we refer to in bcmdhd driver. Thanks!",
       "revId": "0abafd32e2d46c6b1e4aa260babba947dd547498",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6db60767_e43a992c",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 36664
+      },
+      "writtenOn": "2020-11-21T17:52:04Z",
+      "side": 1,
+      "message": "Zhiyi,\n\nIs this copied over from the dhd driver source? Any reason why we cannot add it directly in the driver source? Thanks.",
+      "revId": "0abafd32e2d46c6b1e4aa260babba947dd547498",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
