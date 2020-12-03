@@ -18,6 +18,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a0418da_917e5c2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-12-03T18:18:30Z",
+      "side": 1,
+      "message": "Just a couple of nits",
+      "revId": "0abafd32e2d46c6b1e4aa260babba947dd547498",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6db60767_e43a992c",
@@ -49,6 +66,52 @@
       "side": 1,
       "message": "This is a new struct introduced in brcm\u0027s WPA3 support patch for dhd driver, it should be added into dhd driver in the future, should I add it directly in the driver source for now? Thanks.",
       "parentUuid": "6db60767_e43a992c",
+      "revId": "0abafd32e2d46c6b1e4aa260babba947dd547498",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46cfc619_efa4fc8f",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-12-03T18:18:30Z",
+      "side": 1,
+      "message": "data?",
+      "range": {
+        "startLine": 70,
+        "startChar": 22,
+        "endLine": 70,
+        "endChar": 26
+      },
+      "revId": "0abafd32e2d46c6b1e4aa260babba947dd547498",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08399fd6_721ada64",
+        "filename": "crossdriver/wlioctl.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2020-12-03T18:18:30Z",
+      "side": 1,
+      "message": "Would be good to have some description...",
+      "range": {
+        "startLine": 72,
+        "startChar": 3,
+        "endLine": 72,
+        "endChar": 11
+      },
       "revId": "0abafd32e2d46c6b1e4aa260babba947dd547498",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
