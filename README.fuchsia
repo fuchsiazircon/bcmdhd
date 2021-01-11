@@ -18,6 +18,8 @@ Local Modifications:
   * Extracted additional cross-driver (bcmdhd/brcmfmac) symbols into crossdriver/bcmwifi_channels.cc
 * fxr/428360
   * Extracted eventmsgs_ext structure and related definitions into crossdriver/wlioctl.h
+* fxr/469614
+  * Extracted edcf_acparam structure into crossdriver/include/proto/802.11.h
 
 Description:
 
