@@ -5,6 +5,7 @@ source_set("bcmdhd_crossdriver") {
     "bcmwifi_channels.h",
     "dhd.cc",
     "dhd.h",
+    "include/proto/802.11.h",
     "wl_cfg80211.cc",
     "wl_cfg80211.h",
   ]
@@ -13,6 +14,7 @@ source_set("bcmdhd_crossdriver") {
     "bcmwifi_channels.h",
     "dhd.cc",
     "dhd.h",
+    "include/proto/802.11.h",
     "wl_cfg80211.cc",
     "wl_cfg80211.h",
   ]
