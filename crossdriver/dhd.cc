@@ -25,9 +25,103 @@
 
 #include "dhd.h"
 
+#include <stdint.h>
+
 #include <memory>
 
+#include "include/devctrl_if/wlioctl_defs.h"
 #include "wl_cfg80211.h"
+
+bool rspec_to_rate_info(uint32_t rspec, rate_info_t* ri) {
+  uint32_t encode;
+  uint32_t rate;
+
+  if (rspec == 0) {
+    return false;
+  }
+  encode = (rspec & WL_RSPEC_ENCODING_MASK);
+  rate = (rspec & WL_RSPEC_RATE_MASK);
+
+  ri->sgi = ((rspec & WL_RSPEC_SGI) != 0) ? 1 : 0;
+
+  switch (rspec & WL_RSPEC_BW_MASK) {
+    case WL_RSPEC_BW_20MHZ:
+      ri->bw = RATE_INFO_BW_20_MHZ;
+      break;
+    case WL_RSPEC_BW_40MHZ:
+      ri->bw = RATE_INFO_BW_40_MHZ;
+      break;
+    case WL_RSPEC_BW_80MHZ:
+      ri->bw = RATE_INFO_BW_80_MHZ;
+      break;
+    case WL_RSPEC_BW_160MHZ:
+    default:
+      ri->bw = RATE_INFO_BW_160_MHZ;
+      break;
+  }
+
+  if (encode == WL_RSPEC_ENCODE_RATE) {
+    ri->type = RATE_LEGACY;
+    switch (rate) {
+      case 2:
+        ri->idx.b = 0;
+        break;
+      case 4:
+        ri->idx.b = 1;
+        break;
+      case 11:
+        ri->idx.b = 2;
+        break;
+      case 22:
+        ri->idx.b = 3;
+        break;
+      case 12:
+        ri->idx.g = 0;
+        break;
+      case 18:
+        ri->idx.g = 1;
+        break;
+      case 24:
+        ri->idx.g = 2;
+        break;
+      case 36:
+        ri->idx.g = 3;
+        break;
+      case 48:
+        ri->idx.g = 4;
+        break;
+      case 72:
+        ri->idx.g = 5;
+        break;
+      case 96:
+        ri->idx.g = 6;
+        break;
+      case 104:
+      default:
+        ri->idx.g = 7;
+        break;
+    }
+  } else if (encode == WL_RSPEC_ENCODE_HT) {
+    ri->type = RATE_HT;
+    ri->idx.mcs = rate % 16;
+
+    if (rate <= 7) {
+      ri->nss = 1;
+    } else if (rate <= 15) {
+      ri->nss = 2;
+    } else if (rate <= 23) {
+      ri->nss = 3;
+    } else {
+      ri->nss = 4;
+    }
+  } else {
+    ri->type = RATE_VHT;
+    ri->idx.vhtmcs = (rspec & WL_RSPEC_VHT_MCS_MASK);
+    ri->nss = ((rspec & WL_RSPEC_VHT_NSS_MASK) >> WL_RSPEC_VHT_NSS_SHIFT);
+  }
+
+  return true;
+}
 
 bool get_histograms(wl_wstats_cnt_t wl_stats_cnt, chanspec_t chanspec, uint32_t version,
                     uint32_t rxchain, histograms_report_t* out_report) {
