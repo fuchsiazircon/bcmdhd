@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25eae756_9a8920dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2021-02-09T16:53:11Z",
+      "side": 1,
+      "message": "This is a prep for reporting the data rate from the firmware to higher layers.",
+      "revId": "16f7716efd3a897015b1764361d9c05fd6e33f5c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
