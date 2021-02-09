@@ -30,6 +30,29 @@
 
 #include "bcmwifi_channels.h"
 
+enum { RATE_LEGACY, RATE_HT, RATE_VHT };
+
+// rate_info_t bw field uses these values.
+enum { 
+  RATE_INFO_BW_20_MHZ, 
+  RATE_INFO_BW_40_MHZ, 
+  RATE_INFO_BW_80_MHZ, 
+  RATE_INFO_BW_160_MHZ, 
+};
+
+using rate_info_t = struct {
+  uint8_t type;
+  union {
+    uint8_t b;
+    uint8_t g;
+    uint8_t mcs;
+    uint8_t vhtmcs;
+  } idx;
+  uint8_t nss;
+  uint8_t bw;
+  uint8_t sgi;
+};
+
 #define WSTATS_CNT_T_VERSION 1
 #define WSTATS_RATE_RANGE_11B 4
 #define WSTATS_RATE_RANGE_11G 8
@@ -96,6 +119,10 @@ struct histograms_report {
 };
 
 using histograms_report_t = histograms_report;
+
+// Decipher a ratespec. Returns false if ratespec == 0, true otherwise.
+// Ported from dhd_rspec_to_rate_info in dhd_linux.c.
+bool rspec_to_rate_info(uint32_t rspec, rate_info_t* ri);
 
 // Construct a histograms_report_t from the given arguments.
 // Ported from dhd_dev_get_histograms in dhd_linux.c.
