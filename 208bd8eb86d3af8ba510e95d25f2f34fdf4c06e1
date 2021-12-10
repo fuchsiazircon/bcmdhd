@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "38a4957b_31b445a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36664
+      },
+      "writtenOn": "2021-12-10T01:16:02Z",
+      "side": 1,
+      "message": "For now I have pulled in both version 6 and 11 of the counters. Please review when you get a chance.\n\nThanks.",
+      "revId": "208bd8eb86d3af8ba510e95d25f2f34fdf4c06e1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
