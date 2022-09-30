@@ -25,6 +25,9 @@ Local Modifications:
 * fxrev.dev/483877
   * Extracted ratespec parsing logic into crossdriver/dhd.h, crossdriver/dhd.cc, and
     crossdriver/include/devctrl_if/wlioctl_defs.h
+* fxrev.dev/738362
+  * Extracted enum and constants used for configuring firmware WNM support into
+    crossdriver/wlioctl.h and crossdriver/include/devctrl_if/wlioctl_defs.h
 
 Description:
 
