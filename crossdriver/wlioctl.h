@@ -631,4 +631,18 @@ typedef struct {
 
 } wl_wme_cnt_t;
 
+/* "wnm_bsstrans_policy" argument programs behavior after BSSTRANS Req reception.
+ * BSS-Transition feature is used by multiple programs such as NPS-PF, VE-PF,
+ * Band-steering, Hotspot 2.0 and customer requirements. Each PF and its test plan
+ * mandates different behavior on receiving BSS-transition request. To accomodate
+ * such divergent behaviors these policies have been created.
+ */
+enum {
+  WL_BSSTRANS_POLICY_ROAM_ALWAYS = 0,  /* Roam (or disassociate) in all cases */
+  WL_BSSTRANS_POLICY_ROAM_IF_MODE = 1, /* Roam only if requested by Request Mode field */
+  WL_BSSTRANS_POLICY_ROAM_IF_PREF = 2, /* Roam only if Preferred BSS provided */
+  WL_BSSTRANS_POLICY_WAIT = 3,         /* Wait for deauth and send Accepted status */
+  WL_BSSTRANS_POLICY_PRODUCT = 4,      /* Policy for real product use cases (non-pf) */
+};
+
 #endif  // THIRD_PARTY_BCMDHD_CROSSDRIVER_WLIOCTL_H_
