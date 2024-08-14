@@ -28,6 +28,8 @@ Local Modifications:
 * fxrev.dev/738362
   * Extracted enum and constants used for configuring firmware WNM support into
     crossdriver/wlioctl.h and crossdriver/include/devctrl_if/wlioctl_defs.h
+* fxrev.dev/1100993
+  * Extracted input type for firmware reassoc command into crossdriver/wlioctl.h
 
 Description:
 

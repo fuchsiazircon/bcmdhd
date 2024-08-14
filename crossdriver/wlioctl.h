@@ -31,6 +31,21 @@
 typedef uint32_t uint32;
 typedef uint16_t uint16;
 
+/* used for reassociation/roam to a specific BSSID and channel */
+using wl_reassoc_params_t = struct reassoc_params {
+  uint8_t bssid[ETH_ALEN];    /**< 00:00:00:00:00:00: broadcast scan */
+  uint16_t bssid_cnt;         /**< 0: use chanspec_num, and the single bssid,
+                               * otherwise count of chanspecs in chanspec_list
+                               * AND paired bssids following chanspec_list
+                               * also, chanspec_num has to be set to zero
+                               * for bssid list to be used
+                               */
+  int32_t chanspec_num;       /**< 0: all available channels,
+                               * otherwise count of chanspecs in chanspec_list
+                               */
+  uint16_t chanspec_list[1];  /**< list of chanspecs */
+};
+
 using event_msgs_ext_command_t = enum event_msgs_ext_command {
   EVENTMSGS_NONE = 0,
   EVENTMSGS_SET_BIT = 1,
