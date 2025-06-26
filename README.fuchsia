@@ -30,6 +30,9 @@ Local Modifications:
     crossdriver/wlioctl.h and crossdriver/include/devctrl_if/wlioctl_defs.h
 * fxrev.dev/1100993
   * Extracted input type for firmware reassoc command into crossdriver/wlioctl.h
+* fxrev.dev/1322645
+  * Extracted logic for chanspec conversion into crossdriver/bcmwifi_channels.h and 
+    crossdriver/bcmwifi_channels.cc
 
 Description:
 
